@@ -734,6 +734,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/OjashChaudhary/leet-code-solution-in-java-/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/OjashChaudhary/leet-code-solution-in-java-/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/OjashChaudhary/leet-code-solution-in-java-/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/OjashChaudhary/leet-code-solution-in-java-/tree/master/0319-bulb-switcher) |
 | [0380-insert-delete-getrandom-o1](https://github.com/OjashChaudhary/leet-code-solution-in-java-/tree/master/0380-insert-delete-getrandom-o1) |
 | [0384-shuffle-an-array](https://github.com/OjashChaudhary/leet-code-solution-in-java-/tree/master/0384-shuffle-an-array) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/OjashChaudhary/leet-code-solution-in-java-/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -1340,4 +1341,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0175-combine-two-tables](https://github.com/OjashChaudhary/leet-code-solution-in-java-/tree/master/0175-combine-two-tables) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/OjashChaudhary/leet-code-solution-in-java-/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
