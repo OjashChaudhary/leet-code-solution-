@@ -739,6 +739,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0384-shuffle-an-array](https://github.com/OjashChaudhary/leet-code-solution-in-java-/tree/master/0384-shuffle-an-array) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/OjashChaudhary/leet-code-solution-in-java-/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/OjashChaudhary/leet-code-solution-in-java-/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0672-bulb-switcher-ii](https://github.com/OjashChaudhary/leet-code-solution-in-java-/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/OjashChaudhary/leet-code-solution-in-java-/tree/master/0836-rectangle-overlap) |
 | [0973-k-closest-points-to-origin](https://github.com/OjashChaudhary/leet-code-solution-in-java-/tree/master/0973-k-closest-points-to-origin) |
 | [1201-ugly-number-iii](https://github.com/OjashChaudhary/leet-code-solution-in-java-/tree/master/1201-ugly-number-iii) |
@@ -866,6 +867,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0287-find-the-duplicate-number](https://github.com/OjashChaudhary/leet-code-solution-in-java-/tree/master/0287-find-the-duplicate-number) |
 | [0338-counting-bits](https://github.com/OjashChaudhary/leet-code-solution-in-java-/tree/master/0338-counting-bits) |
 | [0461-hamming-distance](https://github.com/OjashChaudhary/leet-code-solution-in-java-/tree/master/0461-hamming-distance) |
+| [0672-bulb-switcher-ii](https://github.com/OjashChaudhary/leet-code-solution-in-java-/tree/master/0672-bulb-switcher-ii) |
 | [2044-count-number-of-maximum-bitwise-or-subsets](https://github.com/OjashChaudhary/leet-code-solution-in-java-/tree/master/2044-count-number-of-maximum-bitwise-or-subsets) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/OjashChaudhary/leet-code-solution-in-java-/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/OjashChaudhary/leet-code-solution-in-java-/tree/master/3644-maximum-k-to-sort-a-permutation) |
@@ -945,6 +947,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0417-pacific-atlantic-water-flow](https://github.com/OjashChaudhary/leet-code-solution-in-java-/tree/master/0417-pacific-atlantic-water-flow) |
 | [0543-diameter-of-binary-tree](https://github.com/OjashChaudhary/leet-code-solution-in-java-/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/OjashChaudhary/leet-code-solution-in-java-/tree/master/0572-subtree-of-another-tree) |
+| [0672-bulb-switcher-ii](https://github.com/OjashChaudhary/leet-code-solution-in-java-/tree/master/0672-bulb-switcher-ii) |
 | [0684-redundant-connection](https://github.com/OjashChaudhary/leet-code-solution-in-java-/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/OjashChaudhary/leet-code-solution-in-java-/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/OjashChaudhary/leet-code-solution-in-java-/tree/master/0733-flood-fill) |
@@ -981,6 +984,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/OjashChaudhary/leet-code-solution-in-java-/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0399-evaluate-division](https://github.com/OjashChaudhary/leet-code-solution-in-java-/tree/master/0399-evaluate-division) |
 | [0417-pacific-atlantic-water-flow](https://github.com/OjashChaudhary/leet-code-solution-in-java-/tree/master/0417-pacific-atlantic-water-flow) |
+| [0672-bulb-switcher-ii](https://github.com/OjashChaudhary/leet-code-solution-in-java-/tree/master/0672-bulb-switcher-ii) |
 | [0684-redundant-connection](https://github.com/OjashChaudhary/leet-code-solution-in-java-/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/OjashChaudhary/leet-code-solution-in-java-/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/OjashChaudhary/leet-code-solution-in-java-/tree/master/0733-flood-fill) |
